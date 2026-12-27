@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "3.17",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.17.apk",
-  "sha256": "4c9aeeb233bfe2c65ea18fb73a0d6846d20e73b35a7e3f27d791d3915ec94316",
-  "sizeBytes": 43087458,
-  "notes": "Celular com cara nova ate o banner: logo completa, busca em pilula e sininho de avisos no topo, banner alto com logo do filme e botao branco Assistir, puxar pra baixo atualiza. Player de canais igual a referencia: video em cima com girar, janelinha e tela cheia, nossas categorias, busca e lista com logo redondinha. Icones do menu de baixo novos, menos o da Conta. TV continua igual a 3.16."
+  "versionCode": 47,
+  "versionName": "3.18",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.18.apk",
+  "sha256": "65eb7150d8a9221bcfd8cbff55834b492a5bfe7354a1de09c766afb1ecb662b3",
+  "sizeBytes": 43103842,
+  "notes": "Player de canais da TV novo, igual a referencia: nome do canal com AO VIVO, botoes Canais, Guia, Favoritos e Info, painel de canais com o video do lado e botao esquerdo do controle abre o menu. Apertar em Canais ja entra tocando o primeiro canal, na TV e no celular. No celular, tocar no video nao abre tela cheia, so no icone quadradinho. E quando a lista principal liberar espaco, o aparelho volta sozinho pra ela."
 }
