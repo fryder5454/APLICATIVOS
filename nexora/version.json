@@ -1,8 +1,8 @@
 {
-  "versionCode": 44,
-  "versionName": "3.15",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.15.apk",
-  "sha256": "fa5f60968f40ec15c8e8fea997ad27a22ab7f101917c8b8c54308f9e79784c00",
-  "sizeBytes": 43079266,
-  "notes": "Catalogo novo na TV, igual a referencia: sem a barra de cima, generos com nome limpo e selo de idade nas capas."
+  "versionCode": 45,
+  "versionName": "3.16",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.16.apk",
+  "sha256": "12d41e58dfc8ff93a891de026433b1132108f737367cf791c7d1e6f1108d9d14",
+  "sizeBytes": 43083362,
+  "notes": "Tela inicial nova na TV: menu em pilula flutuante branquinha, banner em cartao com logo, sinopse e brilho das cores atras. Catalogo com fundo bem escuro, botoes menores cabendo 10 generos e selo de idade brasileiro."
 }
