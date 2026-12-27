@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
-  "versionName": "3.20",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.20.apk",
-  "sha256": "fe5b38614dc782a8ae7a2e44597d59b03dd5441f2ebb5701a43d61cd6b117a36",
-  "sizeBytes": 43107938,
-  "notes": "Lista nova do Admin agora mostra o preparo: no celular, barrinha de progresso dentro do sininho, e na TV aparece na tela Conta, com a porcentagem real de quanto falta carregar."
+  "versionCode": 50,
+  "versionName": "3.21",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.21.apk",
+  "sha256": "e34bc497b31efb5666b5856697ee0160c3c4f12738dc93b1251937c00f801dbd",
+  "sizeBytes": 43112034,
+  "notes": "Preparo da lista agora mostra a porcentagem no sininho do celular e na Conta da TV, continua de onde parou se fechar no meio, e a lista em uso no Admin entra sozinha no aplicativo quando termina de carregar."
 }
