@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "3.12",
-  "apkUrl": "",
-  "sha256": "",
-  "sizeBytes": 0,
-  "notes": ""
+  "versionCode": 42,
+  "versionName": "3.13",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.13.apk",
+  "sha256": "b4f3fcabe8d03057305baa451bbd4b040918895514a8644740ff5190e8778f08",
+  "sizeBytes": 43075170,
+  "notes": "Atualizacao automatica online: o NEXORA avisa quando sair versao nova, baixa com barrinha de progresso e instala por cima."
 }
