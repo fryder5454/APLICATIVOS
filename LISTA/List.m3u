@@ -1,82 +1,79 @@
-LISTA NEXORA PLAY — LINKS PREPARADOS
+#EXTM3U
 
-Links convertidos para o formato alternativo do Google Drive (uc?export=download).
-Atenção: esse formato pode iniciar download/mostrar confirmação; não garante streaming direto no player.
-
-[Filmes] Quatro irmãos (2005)
+#EXTINF:-1 group-title="Filmes",Quatro irmãos (2005)
 https://drive.google.com/uc?export=download&id=1_EafSi4GjKv2u0x1H5hJtO9n0OcRLzju
 
-[Filmes] Um Herói de Brinquedo (1996)
+#EXTINF:-1 group-title="Filmes",Um Herói de Brinquedo (1996)
 https://drive.google.com/uc?export=download&id=1rDVFXSTcQ8LIOD4rQDfDlBn-txREBq7P
 
-[Filmes] V de Vingança (2005)
+#EXTINF:-1 group-title="Filmes",V de Vingança (2005)
 https://drive.google.com/uc?export=download&id=17ItIihJQHYGWozRKXlCK5L_wB-7SykEe
 
-[Séries] Lost (2024) S01E01
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E01
 https://drive.google.com/uc?export=download&id=1oxumtSOl-GgWofJ0qsgh9qw03Wk0z43t
 
-[Séries] Lost (2024) S01E02
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E02
 https://drive.google.com/uc?export=download&id=1LEhjAu-K1lLaBpmZ4dcV9HKtsSXXpUQg
 
-[Séries] Lost (2024) S01E03
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E03
 https://drive.google.com/uc?export=download&id=1FZz69HUj9h9Dxsq0m2qFGyavQb-PhFdE
 
-[Séries] Lost (2024) S01E04
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E04
 https://drive.google.com/uc?export=download&id=16dEr_VNKB3qLHLtrwbNVvoVL3yJ4Wku3
 
-[Séries] Lost (2024) S01E05
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E05
 https://drive.google.com/uc?export=download&id=1W7EyYvMqwinh1Hw6CRfKjpRuPITDVGks
 
-[Séries] Lost (2024) S01E06
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E06
 https://drive.google.com/uc?export=download&id=1D8C2u_otXq0oQ0Q6SqJmWItx7Z05jwoK
 
-[Séries] Lost (2024) S01E07
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E07
 https://drive.google.com/uc?export=download&id=18gXvUqAYWc3l_6LXOaaVhOadCm53DuSL
 
-[Séries] Lost (2024) S01E08
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E08
 https://drive.google.com/uc?export=download&id=1jK7FDoXqiGUwV4_grXulPzqfAp7V2L2t
 
-[Séries] Lost (2024) S01E09
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E09
 https://drive.google.com/uc?export=download&id=1qMBGBGVqp35f62DcnOUchoWeccD-j3tV
 
-[Séries] Lost (2024) S01E10
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E10
 https://drive.google.com/uc?export=download&id=1OHgQo1fs-rbIjLUcKunhPjz4nuTjoAvR
 
-[Séries] Lost (2024) S01E12
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E12
 https://drive.google.com/uc?export=download&id=164EkAgpD7Vf_DbhEzLC2_gXHbJlC3GmK
 
-[Séries] Lost (2024) S01E13
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E13
 https://drive.google.com/uc?export=download&id=1r3P7b1MakNRLmKohDtHzU6rhijmXrCbS
 
-[Séries] Lost (2024) S01E14
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E14
 https://drive.google.com/uc?export=download&id=1ORfD2bk3SCCJTIaEulFlitC3Uh1ZUc3Q
 
-[Séries] Lost (2024) S01E15
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E15
 https://drive.google.com/uc?export=download&id=1hdylkWI6IqAmxtaulAp-G0CxOiJnaSmy
 
-[Séries] Lost (2024) S01E16
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E16
 https://drive.google.com/uc?export=download&id=1WdHNHaKhsgB0isoulUouAHdVvh18fzvO
 
-[Séries] Lost (2024) S01E17
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E17
 https://drive.google.com/uc?export=download&id=1vaRIAHqAKwrXJExK4Rt0Xz1rf1RZ1zAa
 
-[Séries] Lost (2024) S01E18
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E18
 https://drive.google.com/uc?export=download&id=1TDTDNYSNyjYS-gdxa0SH1tbdT57d3lpY
 
-[Séries] Lost (2024) S01E19
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E19
 https://drive.google.com/uc?export=download&id=1X-IAY1lhEO0J3Sv-SpiR9ATHxBZOi89b
 
-[Séries] Lost (2024) S01E21
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E21
 https://drive.google.com/uc?export=download&id=1uklckNHEJWHV5zsfTCqLX3fsn7w7i547
 
-[Séries] Lost (2024) S01E22
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E22
 https://drive.google.com/uc?export=download&id=1OXfOqMECS7bQjzGjaEOcEkdvCK263AE_
 
-[Séries] Lost (2024) S01E23
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E23
 https://drive.google.com/uc?export=download&id=1IWr8QutmcBuuZseq52ctp7VlUwlNbElZ
 
-[Séries] Lost (2024) S01E24
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E24
 https://drive.google.com/uc?export=download&id=1_ERorPVPhbmtOgnhNpahVwjVhDyjhLYc
 
-[Séries] Lost (2024) S01E25
+#EXTINF:-1 group-title="Séries",Lost (2024) S01E25
 https://drive.google.com/uc?export=download&id=174zKRXFewwQpl0immkodfZMLEa0QQdvM
