@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "3.19",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.19.apk",
-  "sha256": "9e5873e79c7e6161399226efc8c0819e35d1eba028da3e7ece9fcf1cc966df7d",
-  "sizeBytes": 43103842,
-  "notes": "Canais na TV agora abre direto no player novo, sem piscar a tela antiga antes. O painel de canais mostra todos os canais da lista. E na tela inicial da TV, subir dos Ultimos adicionados vai pro banner inteiro e o proximo aperto ja vai pro menu de cima, sem aperto morto."
+  "versionCode": 49,
+  "versionName": "3.20",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.20.apk",
+  "sha256": "fe5b38614dc782a8ae7a2e44597d59b03dd5441f2ebb5701a43d61cd6b117a36",
+  "sizeBytes": 43107938,
+  "notes": "Lista nova do Admin agora mostra o preparo: no celular, barrinha de progresso dentro do sininho, e na TV aparece na tela Conta, com a porcentagem real de quanto falta carregar."
 }
