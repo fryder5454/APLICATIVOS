@@ -1,8 +1,8 @@
 {
-  "versionCode": 45,
-  "versionName": "3.16",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.16.apk",
-  "sha256": "12d41e58dfc8ff93a891de026433b1132108f737367cf791c7d1e6f1108d9d14",
-  "sizeBytes": 43083362,
-  "notes": "Tela inicial nova na TV: menu em pilula flutuante branquinha, banner em cartao com logo, sinopse e brilho das cores atras. Catalogo com fundo bem escuro, botoes menores cabendo 10 generos e selo de idade brasileiro."
+  "versionCode": 46,
+  "versionName": "3.17",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.17.apk",
+  "sha256": "4c9aeeb233bfe2c65ea18fb73a0d6846d20e73b35a7e3f27d791d3915ec94316",
+  "sizeBytes": 43087458,
+  "notes": "Celular com cara nova ate o banner: logo completa, busca em pilula e sininho de avisos no topo, banner alto com logo do filme e botao branco Assistir, puxar pra baixo atualiza. Player de canais igual a referencia: video em cima com girar, janelinha e tela cheia, nossas categorias, busca e lista com logo redondinha. Icones do menu de baixo novos, menos o da Conta. TV continua igual a 3.16."
 }
