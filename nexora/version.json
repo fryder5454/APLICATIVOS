@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "3.14",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.14.apk",
-  "sha256": "6757e41afb827e6d8031d8500961a83f99cf858b38943885377aa63cf478771c",
-  "sizeBytes": 43075170,
-  "notes": "Teste da atualizacao online: esta versao chegou sozinha pela nuvem, sem baixar APK no chat."
+  "versionCode": 44,
+  "versionName": "3.15",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.15.apk",
+  "sha256": "fa5f60968f40ec15c8e8fea997ad27a22ab7f101917c8b8c54308f9e79784c00",
+  "sizeBytes": 43079266,
+  "notes": "Catalogo novo na TV, igual a referencia: sem a barra de cima, generos com nome limpo e selo de idade nas capas."
 }
