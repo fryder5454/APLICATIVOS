@@ -1,8 +1,8 @@
 {
-  "versionCode": 51,
-  "versionName": "3.22",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.22.apk",
-  "sha256": "2ea2fafdbe4a13748f9d8f40297ddf474841990c33aff048d79bfb604fed9c32",
-  "sizeBytes": 44657522,
-  "notes": "Conta nova igual a que voce aprovou: ao abrir escolhe quem esta assistindo na TV e no celular, criar e editar perfil com avatar novo, PIN e perfil infantil so com coisa infantil e sem canais ao vivo. Continuar assistindo salvo separado em cada perfil."
+  "versionCode": 52,
+  "versionName": "3.23",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.23.apk",
+  "sha256": "2bc7a86a34029b4170ba2b68cb72f5759b005dfdf1d33ea62a6041a8a845a6b8",
+  "sizeBytes": 44661618,
+  "notes": "Perfil infantil arrumado: banner e todo o conteudo infantil da lista entram automatico, sem precisar liberar categoria e sem conteudo de adulto escapando. Troca de categoria no catalogo agora e instantanea, capa conhecida aparece na hora no celular e na TV."
 }
