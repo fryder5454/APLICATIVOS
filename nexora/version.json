@@ -1,8 +1,8 @@
 {
-  "versionCode": 50,
-  "versionName": "3.21",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.21.apk",
-  "sha256": "e34bc497b31efb5666b5856697ee0160c3c4f12738dc93b1251937c00f801dbd",
-  "sizeBytes": 43112034,
-  "notes": "Preparo da lista agora mostra a porcentagem no sininho do celular e na Conta da TV, continua de onde parou se fechar no meio, e a lista em uso no Admin entra sozinha no aplicativo quando termina de carregar."
+  "versionCode": 51,
+  "versionName": "3.22",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.22.apk",
+  "sha256": "2ea2fafdbe4a13748f9d8f40297ddf474841990c33aff048d79bfb604fed9c32",
+  "sizeBytes": 44657522,
+  "notes": "Conta nova igual a que voce aprovou: ao abrir escolhe quem esta assistindo na TV e no celular, criar e editar perfil com avatar novo, PIN e perfil infantil so com coisa infantil e sem canais ao vivo. Continuar assistindo salvo separado em cada perfil."
 }
