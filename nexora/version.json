@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "3.26",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.26.apk",
-  "sha256": "87885f388c08b1184b78a97df430165420146b0f5c9b1837879886d5393a7ade",
+  "versionCode": 56,
+  "versionName": "3.27",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.27.apk",
+  "sha256": "e97a4db1cb16702bece051210b75ac3b10185f0ed7d908a5d2ae28562e88aaed",
   "sizeBytes": 44669810,
-  "notes": "Canais abrindo mais leve na TV e no celular, zapear segurando sem travar, lista preparando filmes, series e canais em etapas continuando de onde parou."
+  "notes": "Pop-up de atualizacao novo, pequenininho e compacto na TV e no celular."
 }
