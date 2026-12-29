@@ -1,8 +1,8 @@
 {
-  "versionCode": 53,
-  "versionName": "3.24",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.24.apk",
-  "sha256": "ad8c1ae4af1913e3c9cfc802c425e5f53ee07f92e988331284c4d94442377846",
+  "versionCode": 54,
+  "versionName": "3.25",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.25.apk",
+  "sha256": "ad5cd260622f218b240cf383aa570fd8f859e800730b57cb11870d4a4d2fa42e",
   "sizeBytes": 44665714,
-  "notes": "Travamento na TV e no celular corrigido: canais ao vivo e navegacao leves mesmo com lista pesada. Lista unica e simples: a lista do Admin carrega sozinha em segundo plano, barra andando ate 100 por cento, e lista tirada do Admin some do NEXORA."
+  "notes": "Lista preparando em etapas: filmes primeiro, series depois e canais por ultimo, pra Home abrir antes. Se fechar o aplicativo no meio, continua de onde parou."
 }
