@@ -1,8 +1,8 @@
 {
-  "versionCode": 52,
-  "versionName": "3.23",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.23.apk",
-  "sha256": "2bc7a86a34029b4170ba2b68cb72f5759b005dfdf1d33ea62a6041a8a845a6b8",
-  "sizeBytes": 44661618,
-  "notes": "Perfil infantil arrumado: banner e todo o conteudo infantil da lista entram automatico, sem precisar liberar categoria e sem conteudo de adulto escapando. Troca de categoria no catalogo agora e instantanea, capa conhecida aparece na hora no celular e na TV."
+  "versionCode": 53,
+  "versionName": "3.24",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.24.apk",
+  "sha256": "ad8c1ae4af1913e3c9cfc802c425e5f53ee07f92e988331284c4d94442377846",
+  "sizeBytes": 44665714,
+  "notes": "Travamento na TV e no celular corrigido: canais ao vivo e navegacao leves mesmo com lista pesada. Lista unica e simples: a lista do Admin carrega sozinha em segundo plano, barra andando ate 100 por cento, e lista tirada do Admin some do NEXORA."
 }
