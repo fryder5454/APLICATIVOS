@@ -1,8 +1,8 @@
 {
-  "versionCode": 54,
-  "versionName": "3.25",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.25.apk",
-  "sha256": "ad5cd260622f218b240cf383aa570fd8f859e800730b57cb11870d4a4d2fa42e",
-  "sizeBytes": 44665714,
-  "notes": "Lista preparando em etapas: filmes primeiro, series depois e canais por ultimo, pra Home abrir antes. Se fechar o aplicativo no meio, continua de onde parou."
+  "versionCode": 55,
+  "versionName": "3.26",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.26.apk",
+  "sha256": "87885f388c08b1184b78a97df430165420146b0f5c9b1837879886d5393a7ade",
+  "sizeBytes": 44669810,
+  "notes": "Canais abrindo mais leve na TV e no celular, zapear segurando sem travar, lista preparando filmes, series e canais em etapas continuando de onde parou."
 }
