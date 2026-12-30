@@ -1,8 +1,8 @@
 {
-  "versionCode": 59,
-  "versionName": "3.30",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.30.apk",
-  "sha256": "93ece85374904aac1e414e4cb0caf699d9bbcb02e32369f3c138d3770319ce6f",
-  "sizeBytes": 44682098,
-  "notes": "Categorias da TV sem travar nem fechar e anos aparecendo no filtro."
+  "versionCode": 60,
+  "versionName": "3.31",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.31.apk",
+  "sha256": "4e916701a9e31052bba14165c49197df767a19ea0263d55d0b7aee51753d1d87",
+  "sizeBytes": 44686194,
+  "notes": "Categorias mais rapidas por dentro, sem mudar o visual."
 }
