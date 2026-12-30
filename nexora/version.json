@@ -1,8 +1,8 @@
 {
-  "versionCode": 70,
-  "versionName": "3.41",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.41.apk",
-  "sha256": "e2803792b453ebaef6871f5af270d98a2f86099281ea34cd26cdb61f82136563",
-  "sizeBytes": 45850106,
-  "notes": "PIN novo: digitou os 4 digitos certo, entra direto sem confirmar; errado, as bolinhas piscam e apaga para recomecar. Sem botoes, so o X para fechar."
+  "versionCode": 71,
+  "versionName": "3.42",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.42.apk",
+  "sha256": "dd1bfbee5695b492c72b1c47a3bc9ffcde8fa0a09f881227d80dd7c2f5f6d067",
+  "sizeBytes": 45854202,
+  "notes": "PIN: X em destaque no canto superior direito do pop-up. Errou o PIN, as bolinhas piscam vermelho, o pop-up treme e apaga para recomecar."
 }
