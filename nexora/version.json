@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "3.29",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.29.apk",
-  "sha256": "252e34a8fcb17d818aa091f07565046a0a47722115f54104a7e275f9ccec349a",
+  "versionCode": 59,
+  "versionName": "3.30",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.30.apk",
+  "sha256": "93ece85374904aac1e414e4cb0caf699d9bbcb02e32369f3c138d3770319ce6f",
   "sizeBytes": 44682098,
-  "notes": "Pop-up sem cortar, filtro por ano na TV e perfil direto no Início."
+  "notes": "Categorias da TV sem travar nem fechar e anos aparecendo no filtro."
 }
