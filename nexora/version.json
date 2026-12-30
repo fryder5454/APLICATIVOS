@@ -1,8 +1,8 @@
 {
-  "versionCode": 65,
-  "versionName": "3.36",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.36.apk",
-  "sha256": "2a05d14705dd430c735a75c499f95bbaaca362b5264740e1ec6b5e735c11ef64",
+  "versionCode": 66,
+  "versionName": "3.37",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.37.apk",
+  "sha256": "db3b1ec0a37cc822204eb22870b754c0400b2648588e33bd7cc588fb100208d9",
   "sizeBytes": 45829626,
-  "notes": "Conta organizada no celular, carregando ao entrar e confirmacao clara de conta conectada. Conta pendente de confirmacao nao fica mais em beco."
+  "notes": "Conta organizada no celular, carregando ao entrar, confirmacao clara de conta conectada e mensagens certas para conta pendente ou senha antiga."
 }
