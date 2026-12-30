@@ -1,8 +1,8 @@
 {
-  "versionCode": 69,
-  "versionName": "3.40",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.40.apk",
-  "sha256": "355910f48a77d9ccd118a00bbdb2561b8d3b678cf852d86cc3ae924d2b9aaa12",
+  "versionCode": 70,
+  "versionName": "3.41",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.41.apk",
+  "sha256": "e2803792b453ebaef6871f5af270d98a2f86099281ea34cd26cdb61f82136563",
   "sizeBytes": 45850106,
-  "notes": "Revisao do Chaves: menos engasgo no celular e na TV (busca, catalogo, episodios e Home mais leves), player e zap mais firmes, downloads com limite e por perfil, infantil e PIN mais protegidos na sincronizacao."
+  "notes": "PIN novo: digitou os 4 digitos certo, entra direto sem confirmar; errado, as bolinhas piscam e apaga para recomecar. Sem botoes, so o X para fechar."
 }
