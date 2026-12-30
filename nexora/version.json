@@ -1,8 +1,8 @@
 {
-  "versionCode": 68,
-  "versionName": "3.39",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.39.apk",
-  "sha256": "0b849574c1b153407e0d712e38866c1eff8dd49c09f38976d6b72689b0b3f0fe",
-  "sizeBytes": 45841914,
-  "notes": "PIN trava perfil adulto e Gerenciar perfis quando existe perfil infantil com PIN. Correcoes do Chaves: seletor sempre ao abrir, sync nao destranca infantil, troca de conta segura, player e catalogo."
+  "versionCode": 69,
+  "versionName": "3.40",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.40.apk",
+  "sha256": "355910f48a77d9ccd118a00bbdb2561b8d3b678cf852d86cc3ae924d2b9aaa12",
+  "sizeBytes": 45850106,
+  "notes": "Revisao do Chaves: menos engasgo no celular e na TV (busca, catalogo, episodios e Home mais leves), player e zap mais firmes, downloads com limite e por perfil, infantil e PIN mais protegidos na sincronizacao."
 }
