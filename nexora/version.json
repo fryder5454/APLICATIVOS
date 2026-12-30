@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "3.38",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.38.apk",
-  "sha256": "bcf398c32670f8d0c199f22ab15cd610725199ec9a92a766191896d4c3e83c3a",
-  "sizeBytes": 45833722,
-  "notes": "Abrir o app mostra escolher perfil; escolheu, vai ao Inicio daquele perfil. Conta organizada, carregando ao entrar e confirmacao clara."
+  "versionCode": 68,
+  "versionName": "3.39",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.39.apk",
+  "sha256": "0b849574c1b153407e0d712e38866c1eff8dd49c09f38976d6b72689b0b3f0fe",
+  "sizeBytes": 45841914,
+  "notes": "PIN trava perfil adulto e Gerenciar perfis quando existe perfil infantil com PIN. Correcoes do Chaves: seletor sempre ao abrir, sync nao destranca infantil, troca de conta segura, player e catalogo."
 }
