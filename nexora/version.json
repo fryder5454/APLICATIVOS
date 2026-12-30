@@ -1,8 +1,8 @@
 {
-  "versionCode": 62,
-  "versionName": "3.33",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.33.apk",
-  "sha256": "d609e55b158b7f57a8deee8ef30c63c16a5487be065e026bb00093820b8eb229",
+  "versionCode": 63,
+  "versionName": "3.34",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.34.apk",
+  "sha256": "049362163610ab0dba8843d1ca961ed9982b2188fb466da8e1548d48e67767eb",
   "sizeBytes": 44686194,
-  "notes": "Card Preparando sua lista no canto da tela, igual ao FRYDER TV, com barrinha e porcentagem."
+  "notes": "Capas sem moldura branca, so animacao no foco. Nomes menores e fundo do Catalogo desfocado com a capa focada."
 }
