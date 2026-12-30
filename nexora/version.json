@@ -1,8 +1,8 @@
 {
-  "versionCode": 57,
-  "versionName": "3.28",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.28.apk",
-  "sha256": "b2c013652e2304e70d5a922906eebb5c3795eff70db045a3c36e7659615d8c37",
+  "versionCode": 58,
+  "versionName": "3.29",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.29.apk",
+  "sha256": "252e34a8fcb17d818aa091f07565046a0a47722115f54104a7e275f9ccec349a",
   "sizeBytes": 44682098,
-  "notes": "11 melhorias: capa reserva, banner leve, categoria sem engasgo, player retenta sozinho, teclas do controle TCL e mais."
+  "notes": "Pop-up sem cortar, filtro por ano na TV e perfil direto no Início."
 }
