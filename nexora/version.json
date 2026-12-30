@@ -1,8 +1,8 @@
 {
-  "versionCode": 56,
-  "versionName": "3.27",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.27.apk",
-  "sha256": "e97a4db1cb16702bece051210b75ac3b10185f0ed7d908a5d2ae28562e88aaed",
-  "sizeBytes": 44669810,
-  "notes": "Pop-up de atualizacao novo, pequenininho e compacto na TV e no celular."
+  "versionCode": 57,
+  "versionName": "3.28",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.28.apk",
+  "sha256": "b2c013652e2304e70d5a922906eebb5c3795eff70db045a3c36e7659615d8c37",
+  "sizeBytes": 44682098,
+  "notes": "11 melhorias: capa reserva, banner leve, categoria sem engasgo, player retenta sozinho, teclas do controle TCL e mais."
 }
