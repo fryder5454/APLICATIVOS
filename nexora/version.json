@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "3.31",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.31.apk",
-  "sha256": "4e916701a9e31052bba14165c49197df767a19ea0263d55d0b7aee51753d1d87",
+  "versionCode": 61,
+  "versionName": "3.32",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.32.apk",
+  "sha256": "66e305951243b056db8b321cfb356bd414fcf0e3474d9ae79b78981192c0a453",
   "sizeBytes": 44686194,
-  "notes": "Categorias mais rapidas por dentro, sem mudar o visual."
+  "notes": "Capa enquadrada dentro da moldura de selecao, sem sair do quadrado."
 }
