@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "3.34",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.34.apk",
-  "sha256": "049362163610ab0dba8843d1ca961ed9982b2188fb466da8e1548d48e67767eb",
-  "sizeBytes": 44686194,
-  "notes": "Capas sem moldura branca, so animacao no foco. Nomes menores e fundo do Catalogo desfocado com a capa focada."
+  "versionCode": 64,
+  "versionName": "3.35",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.35.apk",
+  "sha256": "bbfe4b2b0ad4b4ae71d22b474c53a3f3bc7be95699dbcbe4e511ebb6f69dca87",
+  "sizeBytes": 45829626,
+  "notes": "Perfil que aprende seu gosto na tela inicial, conta com e-mail e senha para continuar em qualquer aparelho e novos avatares de guerreiros anime."
 }
