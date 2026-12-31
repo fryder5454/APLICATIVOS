@@ -1,8 +1,8 @@
 {
-  "versionCode": 71,
-  "versionName": "3.42",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.42.apk",
-  "sha256": "dd1bfbee5695b492c72b1c47a3bc9ffcde8fa0a09f881227d80dd7c2f5f6d067",
+  "versionCode": 72,
+  "versionName": "3.43",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.43.apk",
+  "sha256": "b28052ec4e679dc13deb64e3fbdb545bd235bfd2abae884b595502932b6e9b8e",
   "sizeBytes": 45854202,
-  "notes": "PIN: X em destaque no canto superior direito do pop-up. Errou o PIN, as bolinhas piscam vermelho, o pop-up treme e apaga para recomecar."
+  "notes": "Tela de conta nova, compacta e sem deslizar, logo inteira. Editar perfil compacto com botao SALVAR sempre visivel funcionando."
 }
