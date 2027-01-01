@@ -1,8 +1,8 @@
 {
-  "versionCode": 75,
-  "versionName": "3.46",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.46.apk",
-  "sha256": "a3c5ea2d54cfcd3bf6a9271d782c64bb7b5aeaa3e34d4dee6e0651b24b26c2a4",
-  "sizeBytes": 46093799,
-  "notes": "Perfil vivo: decoracoes e efeitos animados, fundo do perfil, temas prontos, mais fontes, paleta de cores e neon multicolor. Avatares classicos fora e 24 avatares novos. Salvar perfil corrigido com confirmacao."
+  "versionCode": 76,
+  "versionName": "3.47",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.47.apk",
+  "sha256": "bff991b4abaee715e2bb8abd0b63fd45082250edd5ba354eb7fd90d63695158f",
+  "sizeBytes": 46935585,
+  "notes": "Perfil excluido nao reaparece mais e o nome fica liberado. Sincronizacao de perfis e estilo entre TV e celular corrigida. Avatares novos bonitos e realistas de desenho, anime e cinema."
 }
