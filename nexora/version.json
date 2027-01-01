@@ -1,8 +1,8 @@
 {
-  "versionCode": 76,
-  "versionName": "3.47",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.47.apk",
-  "sha256": "bff991b4abaee715e2bb8abd0b63fd45082250edd5ba354eb7fd90d63695158f",
+  "versionCode": 77,
+  "versionName": "3.48",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.48.apk",
+  "sha256": "e2af279f876837f5db05d153c759f2277e63d7b78763fb135b9694960f062aac",
   "sizeBytes": 46935585,
-  "notes": "Perfil excluido nao reaparece mais e o nome fica liberado. Sincronizacao de perfis e estilo entre TV e celular corrigida. Avatares novos bonitos e realistas de desenho, anime e cinema."
+  "notes": "Sincronizacao nao apaga mais perfil: editar no celular nao some na TV e o perfil apagado por engano volta. Categorias do Catalogo fixas em Todas as abas."
 }
