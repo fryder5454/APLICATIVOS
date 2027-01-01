@@ -1,8 +1,8 @@
 {
-  "versionCode": 74,
-  "versionName": "3.45",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.45.apk",
-  "sha256": "3b6513861047dbf6a4a372057d9626445f17484abca08e5ee8ebe65cccd636d4",
-  "sizeBytes": 45968975,
-  "notes": "Editar perfil novo com lapisinho para escolher avatar, personalizacao e estilo do nome. Configuracoes novas: somente Wi-Fi, visto automatico, armazenamento e limpar cache."
+  "versionCode": 75,
+  "versionName": "3.46",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.46.apk",
+  "sha256": "a3c5ea2d54cfcd3bf6a9271d782c64bb7b5aeaa3e34d4dee6e0651b24b26c2a4",
+  "sizeBytes": 46093799,
+  "notes": "Perfil vivo: decoracoes e efeitos animados, fundo do perfil, temas prontos, mais fontes, paleta de cores e neon multicolor. Avatares classicos fora e 24 avatares novos. Salvar perfil corrigido com confirmacao."
 }
