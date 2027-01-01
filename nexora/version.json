@@ -1,8 +1,8 @@
 {
-  "versionCode": 77,
-  "versionName": "3.48",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.48.apk",
-  "sha256": "e2af279f876837f5db05d153c759f2277e63d7b78763fb135b9694960f062aac",
-  "sizeBytes": 46935585,
-  "notes": "Sincronizacao nao apaga mais perfil: editar no celular nao some na TV e o perfil apagado por engano volta. Categorias do Catalogo fixas em Todas as abas."
+  "versionCode": 78,
+  "versionName": "3.49",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.49.apk",
+  "sha256": "8eb5cfff41e6359b951004841c63ee1ada45319c0c510e2e0c75de0e7e8e6899",
+  "sizeBytes": 46939681,
+  "notes": "Revisao completa do aplicativo: canais sem travar nem voltar para os perfis, botoes, textos, configuracoes, velocidade, layout e player corrigidos."
 }
