@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "3.43",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.43.apk",
-  "sha256": "b28052ec4e679dc13deb64e3fbdb545bd235bfd2abae884b595502932b6e9b8e",
-  "sizeBytes": 45854202,
-  "notes": "Tela de conta nova, compacta e sem deslizar, logo inteira. Editar perfil compacto com botao SALVAR sempre visivel funcionando."
+  "versionCode": 73,
+  "versionName": "3.44",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.44.apk",
+  "sha256": "7bc8b665bd50c9f1e3f52d22b44bf069faa74ef11008ae0198641476cd0f5933",
+  "sizeBytes": 45948495,
+  "notes": "Agora e CinePlay: nome e logo novos, Cine branco e Play azul, tudo que era vermelho ficou azul, no celular e na TV. Lista, conta e perfis continuam os mesmos."
 }
