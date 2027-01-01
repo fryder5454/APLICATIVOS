@@ -1,8 +1,8 @@
 {
-  "versionCode": 73,
-  "versionName": "3.44",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.44.apk",
-  "sha256": "7bc8b665bd50c9f1e3f52d22b44bf069faa74ef11008ae0198641476cd0f5933",
-  "sizeBytes": 45948495,
-  "notes": "Agora e CinePlay: nome e logo novos, Cine branco e Play azul, tudo que era vermelho ficou azul, no celular e na TV. Lista, conta e perfis continuam os mesmos."
+  "versionCode": 74,
+  "versionName": "3.45",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-v3.45.apk",
+  "sha256": "3b6513861047dbf6a4a372057d9626445f17484abca08e5ee8ebe65cccd636d4",
+  "sizeBytes": 45968975,
+  "notes": "Editar perfil novo com lapisinho para escolher avatar, personalizacao e estilo do nome. Configuracoes novas: somente Wi-Fi, visto automatico, armazenamento e limpar cache."
 }
