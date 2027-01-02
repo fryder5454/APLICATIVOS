@@ -1,8 +1,8 @@
 {
-  "versionCode": 12,
-  "versionName": "12.0",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-fryder-roteador/fryder-roteador-v12.apk",
-  "sha256": "293171c0bedfd7230980cfa814246981b595388852a39b81267d2e9902d77f2e",
+  "versionCode": 13,
+  "versionName": "13.0",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-fryder-roteador/fryder-roteador-v13.apk",
+  "sha256": "e1eeb215587796df8662fa5f08cb90008b8fb9e56f57e10584be1a6118f971e9",
   "sizeBytes": 357525,
-  "notes": "Layout em largura total, mais organizado na tela, e varredura de dispositivos corrigida."
+  "notes": "Varredura das redes vizinhas corrigida: agora pede a permissao certa e avisa se a localizacao do celular estiver desligada."
 }
