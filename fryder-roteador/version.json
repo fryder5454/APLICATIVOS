@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "11.0",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-fryder-roteador/fryder-roteador-v11.apk",
-  "sha256": "5ba8eea125bbc7c0624e62575d615c73c3d86c2a4c4f4fe4a3b94be45ffcca96",
+  "versionCode": 12,
+  "versionName": "12.0",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-fryder-roteador/fryder-roteador-v12.apk",
+  "sha256": "293171c0bedfd7230980cfa814246981b595388852a39b81267d2e9902d77f2e",
   "sizeBytes": 357525,
-  "notes": "Nova versao completa: teste de velocidade, canal no melhor ponto, reinicio programado, rede de convidados, modo visita, mapa da rede, prioridade do celular, suporte a varias marcas de roteador, icone novo e visual organizado."
+  "notes": "Layout em largura total, mais organizado na tela, e varredura de dispositivos corrigida."
 }
