@@ -1,8 +1,8 @@
 {
-  "versionCode": 13,
-  "versionName": "13.0",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-fryder-roteador/fryder-roteador-v13.apk",
-  "sha256": "e1eeb215587796df8662fa5f08cb90008b8fb9e56f57e10584be1a6118f971e9",
-  "sizeBytes": 357525,
-  "notes": "Varredura das redes vizinhas corrigida: agora pede a permissao certa e avisa se a localizacao do celular estiver desligada."
+  "versionCode": 14,
+  "versionName": "14.0",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-fryder-roteador/fryder-roteador-v14.apk",
+  "sha256": "27570f8dd54bfcbd42fd63aa006a44950f0cc68abb4354e67c983df9865ea24b",
+  "sizeBytes": 361621,
+  "notes": "Diagnóstico limpo, sem erro técnico na tela. Se a sessão do painel cair, o aplicativo se recupera sozinho. Firmware lido certinho e reinício programado desligado por padrão."
 }
