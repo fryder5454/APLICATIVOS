@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "10.0",
-  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-fryder-roteador/fryder-roteador-v10.apk",
-  "sha256": "1103fa8e5ebed23c1e464f1d7af749c7440f9bd94eb3672aeb10cd6905c9148b",
-  "sizeBytes": 94689,
-  "notes": "Atualizacao automatica online e corte da internet da camera corrigido."
+  "versionCode": 11,
+  "versionName": "11.0",
+  "apkUrl": "https://nuiedlywhazynryxhsfm.supabase.co/storage/v1/object/public/nexora-updates/nexora-play-fryder-roteador/fryder-roteador-v11.apk",
+  "sha256": "5ba8eea125bbc7c0624e62575d615c73c3d86c2a4c4f4fe4a3b94be45ffcca96",
+  "sizeBytes": 357525,
+  "notes": "Nova versao completa: teste de velocidade, canal no melhor ponto, reinicio programado, rede de convidados, modo visita, mapa da rede, prioridade do celular, suporte a varias marcas de roteador, icone novo e visual organizado."
 }
